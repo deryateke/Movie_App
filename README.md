@@ -1,5 +1,5 @@
 
-## 🎬 Movie_App Moview
+## 🎬 Movie_App 
 
 A movie discovery web app that fetches popular movies and allows you to search for any movie using the TMDB API.
 
