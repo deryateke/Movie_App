@@ -30,4 +30,4 @@ Font Awesome - Icons
 
 ## 📸 Preview
 
-(Movie-Website.gif)
+![Moview Preview](Movie-Website.gif)
