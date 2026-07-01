@@ -28,6 +28,6 @@ TMDB API - Movie data
 
 Font Awesome - Icons
 
-## 📸 Preview
+# 📸 Preview
 
-![Moview Preview](Movie-Website.gif)
+![Movi-App](Movie-Website.gif)
